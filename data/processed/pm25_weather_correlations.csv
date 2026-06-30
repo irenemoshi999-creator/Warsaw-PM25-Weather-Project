@@ -1,0 +1,7 @@
+﻿pm25_variable,weather_variable,pearson_correlation,note
+selected_station_pm25_mean_ug_m3,wind_speed_daily_mean_m_s,-0.393,Exploratory correlation only; does not prove causation.
+selected_station_pm25_mean_ug_m3,sea_level_pressure_daily_mean_hpa,0.317,Exploratory correlation only; does not prove causation.
+selected_station_pm25_mean_ug_m3,station_pressure_daily_mean_hpa,0.314,Exploratory correlation only; does not prove causation.
+selected_station_pm25_mean_ug_m3,temperature_daily_mean_c,-0.248,Exploratory correlation only; does not prove causation.
+selected_station_pm25_mean_ug_m3,precipitation_6h_total_mm,-0.21,Exploratory correlation only; does not prove causation.
+selected_station_pm25_mean_ug_m3,relative_humidity_daily_mean_percent,-0.067,Exploratory correlation only; does not prove causation.
